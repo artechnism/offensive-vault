@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "e09383df771c17e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "b27db00c652f3514",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b935505ad3c73100",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LAB/github manual.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "github manual.md"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "910f9f03f8e3274b",
+    "type": "split",
+    "children": [
+      {
+        "id": "89316b146a22d342",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c5f9d6539139a8f3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d48ce98ff1a4e6a3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "365c91655b88b36d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4a7a066d8979a189",
+    "type": "split",
+    "children": [
+      {
+        "id": "e0434db0b44d5af2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4d74e8e14d674c43",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "7b47051a5b8f3539",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "71304c0334dd3aa0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e52735057524bed2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8ace64885e8006b2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b935505ad3c73100",
+  "lastOpenFiles": [
+    "Deepseek_Vault/03-Tools/ffuf.md",
+    "Deepseek_Vault/02-Classes/WebPT.md",
+    "Deepseek_Vault/02-Classes/BlueTeam.md",
+    "Deepseek_Vault/02-Classes/AndroidPT.md",
+    "Deepseek_Vault/02-Classes/FortinetWebAdv.md",
+    "Deepseek_Vault/02-Classes/RedTeam.md",
+    "Deepseek_Vault/00-Dashboard/Roadmap-8-Weeks.md",
+    "Deepseek_Vault/00-Dashboard/Dashboard.md",
+    "Deepseek_Vault/attachments",
+    "Deepseek_Vault/99-Templates",
+    "Deepseek_Vault/08-Videos",
+    "Deepseek_Vault/07-Certs",
+    "Deepseek_Vault/06-English",
+    "Deepseek_Vault/05-BugBounty/Findings",
+    "Deepseek_Vault/05-BugBounty",
+    "Deepseek_Vault/04-Labs",
+    "Deepseek_Vault/03-Tools",
+    "Deepseek_Vault/02-Classes",
+    "02-Web-Pentest/Tools/Ffuf.md.md",
+    "LAB/github manual.md.md",
+    "02-Web-Pentest/Tools/Vscode/dvwa config's.md",
+    "02-Web-Pentest/Tools/Vscode/اپ های پایه ازمایشگاه.md",
+    "02-Web-Pentest/Tools/Vscode/تنظیمات ظاهری حرفه‌ای.md",
+    "02-Web-Pentest/Tools/Vscode/docker installation on wsl.md",
+    "02-Web-Pentest/Labs/نصب wsl  و کانفیگش.md",
+    "02-Web-Pentest/Tools/Vscode/extensions.md",
+    "02-Web-Pentest/Tools/Microsoft Defender/راهنمای جامع مدیریت و کانفیگ Microsoft Defender در ویندوز ۱۱.md",
+    "LAB/README.md",
+    "02-Web-Pentest/Labs/README.md",
+    "02-Web-Pentest/Labs/Session 02- Advanced Recon, Subdomain Enumeration & Takeover.md",
+    "02-Web-Pentest/Checklists/Web-API-Checklist.md",
+    "02-Web-Pentest/Labs/burp Roadmap.md",
+    "02-Web-Pentest/Tools/Nuclei/README.md.md",
+    "02-Web-Pentest/Tools/Nuclei/Nuclei with python.md",
+    "02-Web-Pentest/Tools/Nuclei/scnas.md",
+    "07-Content/GIT_CHEATSHEET.md.md"
+  ]
+}
