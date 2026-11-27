@@ -7,3 +7,6 @@
 # System
 .DS_Store
 Thumbs.db
+
+# Do NOT upload targets
+05-Targets/
