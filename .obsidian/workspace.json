@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LAB/github manual.md.md",
+                "file": "02-Web-Pentest/Tools/Ffuf.md.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "github manual.md"
+              "title": "Ffuf.md"
             }
           }
         ]
@@ -187,6 +187,11 @@
   },
   "active": "b935505ad3c73100",
   "lastOpenFiles": [
+    "02-Web-Pentest/concepts/1-vulnerability-classes.md",
+    "02-Web-Pentest/concepts/2-fuzzing.md",
+    "02-Web-Pentest/concepts",
+    "02-Web-Pentest/New folder",
+    "LAB/github manual.md.md",
     "Deepseek_Vault/03-Tools/ffuf.md",
     "Deepseek_Vault/02-Classes/WebPT.md",
     "Deepseek_Vault/02-Classes/BlueTeam.md",
@@ -203,10 +208,7 @@
     "Deepseek_Vault/05-BugBounty/Findings",
     "Deepseek_Vault/05-BugBounty",
     "Deepseek_Vault/04-Labs",
-    "Deepseek_Vault/03-Tools",
-    "Deepseek_Vault/02-Classes",
     "02-Web-Pentest/Tools/Ffuf.md.md",
-    "LAB/github manual.md.md",
     "02-Web-Pentest/Tools/Vscode/dvwa config's.md",
     "02-Web-Pentest/Tools/Vscode/اپ های پایه ازمایشگاه.md",
     "02-Web-Pentest/Tools/Vscode/تنظیمات ظاهری حرفه‌ای.md",
@@ -220,8 +222,6 @@
     "02-Web-Pentest/Checklists/Web-API-Checklist.md",
     "02-Web-Pentest/Labs/burp Roadmap.md",
     "02-Web-Pentest/Tools/Nuclei/README.md.md",
-    "02-Web-Pentest/Tools/Nuclei/Nuclei with python.md",
-    "02-Web-Pentest/Tools/Nuclei/scnas.md",
-    "07-Content/GIT_CHEATSHEET.md.md"
+    "02-Web-Pentest/Tools/Nuclei/Nuclei with python.md"
   ]
 }
